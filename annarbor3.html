@@ -27,6 +27,15 @@
 
     <!-- Template Stylesheet -->
     <link href="css/aa2core.css" rel="stylesheet">
+    <style>
+        /* Leave room for the sticky nav when jumping to a section */
+        html { scroll-padding-top: 120px; }
+        #schedule { scroll-margin-top: 40px; }
+
+        /* FAQ: keep the +/- icon beside questions that wrap onto several lines */
+        #faq .card-header a { display: flex; justify-content: space-between; align-items: center; line-height: 1.4; padding: 15px 25px; }
+        #faq .card-header a::after { flex: none; margin-left: 20px; }
+    </style>
 </head>
 
 <body>
@@ -48,6 +57,7 @@
                             <a href="#tuition" class="nav-item nav-link">Tuition</a>
                             <a href="#certification" class="nav-item nav-link">Certification</a>
                             <a href="#admissions" class="nav-item nav-link">Application</a>
+                            <a href="#faq" class="nav-item nav-link">FAQ</a>
                             <a href="#contact" class="nav-item nav-link">Contact</a>
                             <!--
                         <a href="https://meaningfulaction.org/fi" class="nav-item nav-link">FI Scheduling System</a>
@@ -81,7 +91,7 @@
         </div>
         <!-- intro video ends -->
         <!-- Timeline Start -->
-        <div id="schedule" class="container-fluid">
+        <div class="container-fluid">
             <div class="container">
                 <div class="admissions-steps">
                     <p>
@@ -119,7 +129,7 @@
                 </div>
 
             <br/><br/>
-            <div class="section-header text-center">
+            <div id="schedule" class="section-header text-center">
                 <h2>Training Schedule</h2>
             </div>
 
@@ -250,7 +260,7 @@
                         </li>
                         <li class="timeline-item">
                             <div class="timeline-info">
-                                <span>Febuary 19 - 20, 2028</span>
+                                <span>February 19 - 20, 2028</span>
                             </div>
                             <div class="timeline-marker"></div>
                             <div class="timeline-content">
@@ -335,7 +345,7 @@
                         </li>
                         <li class="timeline-item">
                             <div class="timeline-info">
-                                <span>Febuary 24 - 25, 2029</span>
+                                <span>February 24 - 25, 2029</span>
                             </div>
                             <div class="timeline-marker"></div>
                             <div class="timeline-content">
@@ -420,7 +430,7 @@
                         </li>
                         <li class="timeline-item">
                             <div class="timeline-info">
-                                <span>Febuary 9 - 10, 2030</span>
+                                <span>February 9 - 10, 2030</span>
                             </div>
                             <div class="timeline-marker"></div>
                             <div class="timeline-content">
@@ -698,6 +708,115 @@
 
                 </div>
             </div>
+
+            <!-- FAQ Start -->
+            <div id="faq" class="container-fluid">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <h2>Frequently Asked Questions</h2>
+                    </div>
+                    <div class="admissions-steps">
+                        <div class="faqs pt-0">
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-attendance" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-attendance">How many days can I miss? How can I make up for missed days?</a>
+                                </h3>
+                                <div id="faq-attendance" class="collapse">
+                                    <div class="card-body">
+                                        <p>We understand that students may need to miss some days each year of the program. We are bound to follow the policy of the Feldenkrais Guild North American Training Accreditation Board, while allowing options for making up missed time wherever possible.</p>
+                                        <p>The four-year training consists of 160 training days, split between roughly 120 in-person days and 40 online days:</p>
+                                        <ul>
+                                            <li style="margin-top: 1em;">You may miss up to 10 days (attending 150 days out of 160) without any need to make up missed time.</li>
+                                            <li style="margin-top: 1em;">You may miss up to 30 days (attending 130 days out of 160) if you make up for any missed days beyond the 10 “free” days. Any of these days may be made up by watching recordings and sending in written reports.</li>
+                                            <li style="margin-top: 1em;">If you must miss more than 30 days (attending fewer than 130 days out of 160), then we will work with you to make special arrangements, generally involving attending days with another cohort, either in-person or online.</li>
+                                        </ul>
+                                        <p>Please note that you are limited to making up a maximum of 20 days via watching recordings and submitting written reports. For the written reports, the requirement is to write at least one full paragraph per video (e.g. each Awareness Through Movement Lesson, discussion, Functional Integration demo, etc.) expressing your thoughts, feelings, and impressions provoked by watching the video.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-joining-late" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-joining-late">Can I join the training late?</a>
+                                </h3>
+                                <div id="faq-joining-late" class="collapse">
+                                    <div class="card-body">
+                                        <p>Yes. Like many Feldenkrais training programs, we welcome new students on a rolling basis during the first year of the training. Accommodations will be made for those who join late to ensure they are caught up.</p>
+                                        <p>You can still join Ann Arbor 3, our four-year Feldenkrais practitioner training that began in November 2026. Enrollment is open through November 2027.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-housing" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-housing">How does the program assist with housing and transportation?</a>
+                                </h3>
+                                <div id="faq-housing" class="collapse">
+                                    <div class="card-body">
+                                        <p>We offer resources and provide opt-in platforms for students to communicate. Generally, students are able to coordinate with one another to find sustainable rhythms during the in-person training segments.</p>
+                                        <p>Students looking for shared housing/rides may join an email list where students can communicate together directly. This is a Google Group, so you may adjust your settings for how often you receive emails. Many students coordinate to reserve rooms on Airbnb, VRBO, or similar.</p>
+                                        <p>For housing, we also provide a listing of available options. These are submitted by community members, and are all within walking distance or a few minutes’ drive of the center in Dexter, MI. Some are not listed elsewhere, and some are offered to FIAA students at a discount. We are happy to offer this listing as a courtesy to students, but please note that we do not inspect, vet, or endorse any of the properties, hosts, or information listed.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-financial-aid" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-financial-aid">Are there scholarships or financial aid?</a>
+                                </h3>
+                                <div id="faq-financial-aid" class="collapse">
+                                    <div class="card-body">
+                                      <p>Some scholarships are available. There is a separate non-profit organization whose mission is to make Feldenkrais trainings more financially accessible. As part of your application, you may indicate if you have a need for financial aid, and we will forward the necessary information.</p>
+                                      <p>Many of our currently enrolled students have received tuition support.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-who" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-who">Who is this training for?</a>
+                                </h3>
+                                <div id="faq-who" class="collapse">
+                                    <div class="card-body">
+                                        <p>The training is open to anyone who wants to get to know themselves in a new way through movement. It’s a chance to discover how to work with unrecognized habits and explore better ways of moving and learning. Some people come for their own growth, while others want to become Feldenkrais practitioners or bring the Method into the work they already do.</p>
+                                        <p>There are no prerequisites. It is helpful, but not necessary, to have some experience with the Feldenkrais Method.</p>
+                                        <p>Many of our students have completed the training while working full time. Our hybrid schedule combining online segments with in-person segments has made it possible for students to work around their other commitments.</p>
+                                        <p>The training may be a good fit for:</p>
+                                        <ul>
+                                            <li><strong>People considering a career change or a new chapter in retirement</strong> who want meaningful, flexible work that gives them a chance to help others and keep learning.</li>
+                                            <li><strong>Performing artists</strong> who want to explore movement in ways that inform their craft and develop a second source of income that can fit around rehearsals, performances, and travel.</li>
+                                            <li><strong>Healthcare professionals</strong> who want to bring another approach to movement and learning into their work with patients, including those living with chronic pain or neurological conditions.</li>
+                                            <li><strong>Educators at all levels, including college instructors</strong>, who want to deepen their students’ learning by giving them more opportunities to experiment, notice differences, and make discoveries of their own.</li>
+                                            <li><strong>People in physically demanding roles</strong>, including military personnel, police officers, and firefighters.</li>
+                                            <li><strong>Parents of children with special needs</strong> including developmental disabilities.</li>
+                                            <li><strong>Bodyworkers and massage therapists</strong> who would like to learn new skills and need to diversify how they use their own bodies.</li>
+                                            <li><strong>People who have had difficulties</strong> due to stroke, traumatic brain injury, chronic pain, spinal cord injury, Parkinson’s, people who experience anxiety and depression, insomnia, emotional trauma, developmental challenges.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-experience" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-experience">What is the training like?</a>
+                                </h3>
+                                <div id="faq-experience" class="collapse">
+                                    <div class="card-body">
+                                        <p>Much of the training is experiential. There are very few lectures. You’ll do Awareness Through Movement&reg; (ATM) lessons, then explore how the movement patterns you felt in your own body can inform a hands-on Functional Integration&reg; (FI) lesson.</p>
+                                        <p>By practicing with classmates, you’ll learn how to listen through touch and adjust what you do in response to how the other person moves. Over time, this becomes a dialogue through movement. </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card">
+                                <h3 class="card-header">
+                                    <a href="#faq-authorization" data-toggle="collapse" role="button" aria-expanded="false" aria-controls="faq-authorization">At what point will I be authorized to offer lessons?</a>
+                                </h3>
+                                <div id="faq-authorization" class="collapse">
+                                    <div class="card-body">
+                                        <p>Near the end of their second year, students receive a provisional certificate that allows them to teach group Awareness Through Movement&reg; lessons and begin earning income from teaching. After completing the four-year program, graduates can become certified Feldenkrais practitioners and offer both group Awareness Through Movement&reg; lessons and individual, hands-on Functional Integration&reg; lessons.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ End -->
         </div>
         
         <!-- Admissions End -->
@@ -774,5 +893,12 @@
 
 <!-- Template Javascript -->
 <script src="js/main.js"></script>
+<script>
+    // Close the mobile menu when a section link is tapped, so it doesn't cover the section
+    $('#navbarCollapse a[href^="#"]').on('click', function () {
+        $('#navbarCollapse').removeClass('show');
+        $('.navbar-toggler').addClass('collapsed').attr('aria-expanded', 'false');
+    });
+</script>
 </body>
 </html>
